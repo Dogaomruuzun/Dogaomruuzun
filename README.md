@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Doğa 👋
 
-<!--
-**Dogaomruuzun/Dogaomruuzun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student | Interested in Full-Stack, AI, and Mobile Apps.
 
-Here are some ideas to get you started:
+### 🚀 What I work with
+- Languages: JavaScript, TypeScript, Python, C#
+- Frontend: React
+- Mobile: Flutter,Kotlin,Java
+- Backend: ASP.NET Core / Node.js
+- DB: PostgreSQL, MySQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧩 Featured Projects
+- Gör&Bildir — Municipal incident reporting system (Flutter + React + ASP.NET + PostgreSQL)
+- Movie recommendation System — (React + Flask)
+
+### 📫 Connect
+- LinkedIn: www.linkedin.com/in/dogaomruuzun
+- Mail: dogaomruuzun@gmail.com

@@ -1,10 +1,10 @@
-# Hi, I'm Doğa 👋
+# Hi, I'm Doğa 
 
 Computer Engineering senior student at Ankara Science University. I build web applications with .NET Core and React, and mobile apps with Flutter. I focus on sustainable, scalable, and secure software development using modern tools such as AI/ML and Docker.
 
 
 
-### 🚀 What I work with
+### What I work with
 **Languages:** JavaScript, TypeScript, Python, C#  
 **Frontend:** React  
 **Mobile:** Flutter, Kotlin, Java  
@@ -62,7 +62,7 @@ Computer Engineering senior student at Ankara Science University. I build web ap
   Highlights: map-based features, structured screens, and a clean user experience.  
 
 
-### 📌 Currently
+### Currently
 - Improving my full-stack architecture skills (clean APIs, auth, deployment)
 - Building portfolio-ready projects with solid documentation and demos
 

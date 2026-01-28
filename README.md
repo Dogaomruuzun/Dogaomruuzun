@@ -66,14 +66,6 @@ Computer Engineering senior student at Ankara Science University. I build web ap
 - Improving my full-stack architecture skills (clean APIs, auth, deployment)
 - Building portfolio-ready projects with solid documentation and demos
 
-
-
-### 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Dogaomruuzun&show_icons=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Dogaomruuzun&layout=compact)
-
-
-
 ### 📫 Connect
 - LinkedIn: https://www.linkedin.com/in/dogaomruuzun  
 - Mail: dogaomruuzun@gmail.com
